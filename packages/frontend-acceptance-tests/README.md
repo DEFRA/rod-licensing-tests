@@ -14,33 +14,47 @@ Install Node Version Manager.
 
 In terminal, make a project folder:
 
+```shell script
 mkdir [project-name] && cd [project-name]
+```
 
 #**Initialise a Node.js project in that folder:**
 
+```shell script
 npm init
+```
 
 #**Clone project to local directory:**
 
+```shell script
 git clone https://github.com/DEFRA/rod-licensing-tests.git
+```
 
 Ensure Node version 20.x is installed and running:
 
+```shell script
 nvm install v20
-
+```
+```shell script
 nvm use v20
+```
 
+```shell script
 node -v
-
+```
 #**Running all the tests:**
 
+```shell script
 npm start local
+```
 
 **Isolating Tests:**
 
 To run isolated tests you can suffix the above command with:
 
+```shell script
 npm start local --spec 01_my_isolated_test.feature
+```
 
 #**Writing Tests:**
 
@@ -64,10 +78,12 @@ Available hooks are listed in hooks.conf.js to be modified as needed. Some exper
 
 To use BrowserStack, add the following environment variables:
 
-BROWSERSTACK_ACCESSKEY=[your BrowserStack access key]
+`BROWSERSTACK_ACCESSKEY=[your BrowserStack access key]`
 
-BROWSERSTACK_USER=[your BrowserStack username]
+`BROWSERSTACK_USER=[your BrowserStack username]`
 
 Then run tests using:
 
+```shell script
 npm start browserstack
+```
